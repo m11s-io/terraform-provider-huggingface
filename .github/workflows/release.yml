@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   release:
-    uses: m11s-io/.github/.github/workflows/provider-release.yml@main
+    uses: m11s-io/.github/.github/workflows/provider-release.yml@95f53f67d4fd130efd8627cc9c633ef737364ca2 # main
     with:
       runs_on: ubuntu-24.04
       goreleaser_version: v2.19.0
